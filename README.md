@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0031-next-permutation) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0234-palindrome-linked-list) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0130-surrounded-regions) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0018-4sum) |
+| [0088-merge-sorted-array](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0217-contains-duplicate) |

@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2187-minimum-time-to-complete-trips](https://github.com/alokkumar-05/LeetCodePractice/tree/master/2187-minimum-time-to-complete-trips) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/alokkumar-05/LeetCodePractice/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/alokkumar-05/LeetCodePractice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/alokkumar-05/LeetCodePractice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/alokkumar-05/LeetCodePractice/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1200-minimum-absolute-difference](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1200-minimum-absolute-difference) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1833-maximum-ice-cream-bars) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/alokkumar-05/LeetCodePractice/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [3536-maximum-product-of-two-digits](https://github.com/alokkumar-05/LeetCodePractice/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/alokkumar-05/LeetCodePractice/tree/master/3731-find-missing-elements) |
 ## Quickselect
@@ -414,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0055-jump-game) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1833-maximum-ice-cream-bars](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1833-maximum-ice-cream-bars) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/alokkumar-05/LeetCodePractice/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 ## Counting Sort
 |  |
 | ------- |

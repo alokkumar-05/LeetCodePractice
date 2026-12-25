@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0443-string-compression) |
 | [0633-sum-of-square-numbers](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0633-sum-of-square-numbers) |
+| [0881-boats-to-save-people](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0881-boats-to-save-people) |
 ## Stack
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0733-flood-fill) |
 | [0875-koko-eating-bananas](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0875-koko-eating-bananas) |
+| [0881-boats-to-save-people](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0881-boats-to-save-people) |
 | [0973-k-closest-points-to-origin](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0274-h-index](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0347-top-k-frequent-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0881-boats-to-save-people](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0881-boats-to-save-people) |
 | [0973-k-closest-points-to-origin](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0973-k-closest-points-to-origin) |
 | [1200-minimum-absolute-difference](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1200-minimum-absolute-difference) |
 | [1338-reduce-array-size-to-the-half](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1338-reduce-array-size-to-the-half) |
@@ -424,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0055-jump-game) |
+| [0881-boats-to-save-people](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0881-boats-to-save-people) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1338-reduce-array-size-to-the-half](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1338-reduce-array-size-to-the-half) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
@@ -514,4 +518,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0319-bulb-switcher) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->

@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-maximum-ice-cream-bars](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1833-maximum-ice-cream-bars) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2079-watering-plants](https://github.com/alokkumar-05/LeetCodePractice/tree/master/2079-watering-plants) |
 | [2187-minimum-time-to-complete-trips](https://github.com/alokkumar-05/LeetCodePractice/tree/master/2187-minimum-time-to-complete-trips) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/alokkumar-05/LeetCodePractice/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [3074-apple-redistribution-into-boxes](https://github.com/alokkumar-05/LeetCodePractice/tree/master/3074-apple-redistribution-into-boxes) |
@@ -495,6 +496,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2079-watering-plants](https://github.com/alokkumar-05/LeetCodePractice/tree/master/2079-watering-plants) |
 | [3498-reverse-degree-of-a-string](https://github.com/alokkumar-05/LeetCodePractice/tree/master/3498-reverse-degree-of-a-string) |
 ## Trie
 |  |

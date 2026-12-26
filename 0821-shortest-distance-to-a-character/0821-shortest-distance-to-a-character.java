@@ -1,22 +1,24 @@
 class Solution {
     public int[] shortestToChar(String s, char c) {
-        int n= s.length() ;
-        int pos = - n;
-        int [] res = new int[n];
-
-        for(int i = 0; i<n ; i++){
-            if(s.charAt(i)==c){
-                pos = i;
-            }
-            res[i]=i-pos;
-        }
-        for(int i = pos-1;i>=0;i--){
-            if(s.charAt(i)==c){
-                pos =i;
-            }
-            res[i]=Math.min(res[i],pos-i);
-        }
-        return res;
+        int lastC = -s.length() - 1;
+        Stack<Integer> st = new Stack<>();
+        int[] ans = new int[s.length()];
         
+        for (int i = 0; i < s.length(); i++) {
+            if (s.charAt(i) != c) {
+                st.push(i);
+                continue;
+            }
+            while (!st.isEmpty()) {
+                int idx = st.pop();
+                ans[idx] = Math.min(idx - lastC, i - idx);
+            }
+            lastC = i;
+        }
+        while (!st.isEmpty()) {
+            int idx = st.pop();
+            ans[idx] = idx - lastC;
+        }
+        return ans;
     }
 }

@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0443-string-compression) |
 | [0633-sum-of-square-numbers](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0633-sum-of-square-numbers) |
+| [0821-shortest-distance-to-a-character](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0821-shortest-distance-to-a-character) |
 | [0881-boats-to-save-people](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0881-boats-to-save-people) |
 ## Stack
 |  |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0695-max-area-of-island](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0733-flood-fill) |
+| [0821-shortest-distance-to-a-character](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0821-shortest-distance-to-a-character) |
 | [0875-koko-eating-bananas](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0881-boats-to-save-people) |
 | [0973-k-closest-points-to-origin](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0973-k-closest-points-to-origin) |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0079-word-search) |
 | [0212-word-search-ii](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0212-word-search-ii) |
 | [0443-string-compression](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0443-string-compression) |
+| [0821-shortest-distance-to-a-character](https://github.com/alokkumar-05/LeetCodePractice/tree/master/0821-shortest-distance-to-a-character) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1544-make-the-string-great](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1544-make-the-string-great) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/alokkumar-05/LeetCodePractice/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
